@@ -5,6 +5,7 @@ import { Instagram, MessageCircle, CheckCheck, ArrowRight, ExternalLink, Sparkle
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/balance/Reveal";
+import { SessionBooking } from "@/components/balance/SessionBooking";
 import { UPCOMING_EVENTS, SOCIAL, WA_CUSTOM_CLASS, WA_DAILY_CLASS, PROGRAMME_FORM_URL } from "@/data/events";
 
 const STEPS = [
@@ -36,11 +37,13 @@ const Booking: React.FC = () => (
         </Reveal>
         <Reveal delay={160}>
           <p className="mt-5 text-ink/75 text-lg max-w-2xl mx-auto">
-            Three paths — classes, the specialized programme, and events. All take about a minute.
+            Book and pay for a session online, or take one of the other paths: classes, the specialized programme and events. All take about a minute.
           </p>
         </Reveal>
       </div>
     </section>
+
+    <SessionBooking />
 
     {/* Paths */}
     <section className="px-4 md:px-8 pb-10">

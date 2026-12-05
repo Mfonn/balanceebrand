@@ -6,6 +6,7 @@ import Home from "./pages/Home";
 import EventsPage from "./pages/CalendarPage";
 import Learn from "./pages/Learn";
 import Booking from "./pages/Booking";
+import BookingThanks from "./pages/BookingThanks";
 import Services from "./pages/Services";
 import TentsAndTonic from "./pages/TentsAndTonic";
 import FitnessSoireeRecap from "./pages/FitnessSoireeRecap";
@@ -37,6 +38,7 @@ const App = () => (
       <Route path="/wellness-ai" element={<WellnessAI />} />
       <Route path="/learn" element={<Learn />} />
       <Route path="/booking" element={<Booking />} />
+      <Route path="/booking/thanks" element={<BookingThanks />} />
       <Route path="/about" element={<About />} />
 
 

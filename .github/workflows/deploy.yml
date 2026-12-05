@@ -32,7 +32,7 @@ jobs:
         run: |
           touch dist/.nojekyll
           cp dist/index.html dist/404.html
-          for route in events just-move services technogym-consultation calendar tents-and-tonic-recap fitness-soiree-recap wellness-ai learn booking about; do
+          for route in events just-move services technogym-consultation calendar tents-and-tonic-recap fitness-soiree-recap wellness-ai learn booking booking/thanks about; do
             mkdir -p "dist/$route"
             cp dist/index.html "dist/$route/index.html"
           done
