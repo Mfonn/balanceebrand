@@ -27,7 +27,7 @@ const Home: React.FC = () => (
             <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-8">
                 <p className="text-xs font-medium uppercase tracking-[0.24em] text-terracotta">Movement · Education · Experiences</p>
-                <h1 className="mt-7 max-w-5xl font-display text-6xl leading-[0.88] sm:text-8xl md:text-9xl lg:text-[8.5rem]">
+                <h1 className="mt-7 max-w-5xl font-display text-5xl leading-[0.92] sm:text-6xl md:text-7xl lg:text-[6.5rem] xl:text-[7rem]">
                   Move with more<br /><span className="italic text-terracotta">understanding.</span>
                 </h1>
               </div>
@@ -36,12 +36,54 @@ const Home: React.FC = () => (
                   Exploring Movement, Education and Experiences
                 </p>
                 <div className="mt-7 flex flex-wrap gap-3">
-                  <Button asChild variant="editorial" size="lg"><Link to="/just-move">Enter Just Move <ArrowRight /></Link></Button>
-                  <Button asChild variant="editorial-outline" size="lg"><Link to="/events">Past events</Link></Button>
+                  <Button asChild variant="editorial" size="lg"><Link to="/just-move">Explore Just Move <ArrowRight /></Link></Button>
+                  <Button asChild variant="editorial-outline" size="lg"><Link to="/booking">Book a Class</Link></Button>
                 </div>
               </div>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      <section aria-labelledby="brand-story-title" className="border-y border-ink/20 bg-card px-4 py-16 md:px-8 md:py-20">
+        <div className="mx-auto max-w-7xl">
+          <Reveal>
+            <p className="text-xs uppercase tracking-[0.24em] text-terracotta">Our approach</p>
+            <h2 id="brand-story-title" className="mt-4 max-w-4xl font-display text-4xl leading-[1.05] sm:text-5xl">
+              A community built on the neuroscience of mindfulness and movement.
+            </h2>
+          </Reveal>
+          <div className="mt-10 grid gap-x-10 md:grid-cols-2">
+            <Reveal className="grid grid-cols-[3.5rem_1fr] gap-5 border-t border-ink/20 py-6">
+              <svg aria-hidden="true" viewBox="0 0 56 56" className="h-12 w-12 text-terracotta" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <path d="M10 37c7-15 12-21 18-21s11 6 18 21M10 37c8 2 14 2 18 0s10-2 18 0" />
+                <circle cx="10" cy="37" r="3" fill="currentColor" /><circle cx="28" cy="16" r="3" fill="currentColor" /><circle cx="46" cy="37" r="3" fill="currentColor" />
+              </svg>
+              <p className="max-w-xl leading-relaxed text-ink/75">Movement is first and foremost communication between the brain, the nervous system, and the physical body.</p>
+            </Reveal>
+            <Reveal delay={60} className="grid grid-cols-[3.5rem_1fr] gap-5 border-t border-ink/20 py-6">
+              <svg aria-hidden="true" viewBox="0 0 56 56" className="h-12 w-12 text-terracotta" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <path d="M7 29c5-11 10-11 15 0s10 11 15 0 10-11 15 0M7 38c5-7 10-7 15 0s10 7 15 0 10-7 15 0" strokeLinecap="round" />
+                <path d="M28 10v7m-4-3.5h8" strokeLinecap="round" />
+              </svg>
+              <p className="max-w-xl leading-relaxed text-ink/75">Moving away from mindless repetition toward systemic understanding—approaching mobility, strength, and functional capacity as interconnected rhythms.</p>
+            </Reveal>
+            <Reveal delay={100} className="grid grid-cols-[3.5rem_1fr] gap-5 border-t border-ink/20 py-6">
+              <svg aria-hidden="true" viewBox="0 0 56 56" className="h-12 w-12 text-terracotta" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <path d="M8 28c5-8 11-12 20-12s15 4 20 12c-5 8-11 12-20 12S13 36 8 28Z" />
+                <path d="M16 28c3-4 7-6 12-6s9 2 12 6c-3 4-7 6-12 6s-9-2-12-6Z" />
+                <circle cx="28" cy="28" r="2.5" fill="currentColor" />
+              </svg>
+              <p className="max-w-xl leading-relaxed text-ink/75">Mindfulness as an active attunement to how you breathe, hold tension, and recover.</p>
+            </Reveal>
+            <Reveal delay={140} className="grid grid-cols-[3.5rem_1fr] gap-5 border-t border-ink/20 py-6">
+              <svg aria-hidden="true" viewBox="0 0 56 56" className="h-12 w-12 text-terracotta" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M28 8v32M14 18h28M11 18l-7 13h14L11 18Zm34 0-7 13h14L45 18ZM19 45h18M23 40h10" />
+                <circle cx="28" cy="13" r="3" fill="currentColor" />
+              </svg>
+              <p className="max-w-xl leading-relaxed text-ink/75">Movement attuned to build longevity, restore posture, and cultivate deep bodily confidence.</p>
+            </Reveal>
+          </div>
         </div>
       </section>
 
