@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Instagram, Phone, MessageCircle, Mail } from "lucide-react";
-import { SOCIAL, WA_PILATES } from "@/data/events";
+import { SOCIAL, WA_PILATES, WA_PRIVATE_BOOKING } from "@/data/events";
 
 export const Footer: React.FC = () => (
   <footer className="mt-20 overflow-hidden border-t border-cream/15 bg-ink text-cream">
@@ -21,6 +21,8 @@ export const Footer: React.FC = () => (
           <li><Link to="/" className="hover:text-peach transition-colors">Home</Link></li>
           <li><Link to="/events" className="hover:text-peach transition-colors">Events</Link></li>
           <li><Link to="/just-move" className="hover:text-peach transition-colors">Just Move Series</Link></li>
+          <li><Link to="/booking" className="hover:text-peach transition-colors">Book a session</Link></li>
+          <li><a href={WA_PRIVATE_BOOKING} target="_blank" rel="noreferrer noopener" className="hover:text-peach transition-colors">Book for your private session/event</a></li>
           <li><Link to="/technogym-consultation" className="hover:text-peach transition-colors">Equipment &amp; spaces</Link></li>
           <li><a href={SOCIAL.newsletter} target="_blank" rel="noreferrer noopener" className="hover:text-peach transition-colors">Newsletter</a></li>
         </ul>

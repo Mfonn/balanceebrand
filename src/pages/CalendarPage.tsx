@@ -6,7 +6,8 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/balance/Reveal";
 import { Button } from "@/components/ui/button";
-import { JUST_MOVE_VIDEO_URL, getEventBySlug } from "@/data/events";
+import { JUST_MOVE_PART3_VIDEO_URL, getEventBySlug } from "@/data/events";
+import justMovePart3Asset from "@/assets/just-move-part-03-artwork.webp";
 
 const RECAP_LINKS: Record<string, string> = {
   "tents-and-tonic": "/tents-and-tonic-recap",
@@ -28,7 +29,7 @@ const EventsPage: React.FC = () => {
 
         <section className="px-4 py-16 md:px-8 md:py-24">
           <div className="mx-auto max-w-7xl">
-            <Reveal><div className="grid overflow-hidden bg-ink text-cream lg:grid-cols-2"><div className="p-8 md:p-12"><p className="text-xs uppercase tracking-[0.24em] text-peach">Most recent · October 2026</p><h2 className="mt-4 font-display text-5xl">Just Move, Part 02</h2><p className="mt-5 max-w-xl leading-relaxed text-cream/65">A conversation on bone density, the gym and your relationship with weights.</p><div className="mt-8 flex flex-wrap gap-3"><Button asChild className="bg-cream text-ink hover:bg-terracotta hover:text-cream"><a href={JUST_MOVE_VIDEO_URL} target="_blank" rel="noreferrer noopener"><Play /> Watch recording</a></Button><Button asChild variant="outline" className="border-cream/40 bg-transparent text-cream hover:bg-cream hover:text-ink"><Link to="/just-move">Series page <ArrowRight /></Link></Button></div></div><div className="flex min-h-[320px] items-center justify-center bg-terracotta p-8"><span className="font-display text-[10rem] leading-none text-cream/85">02</span></div></div></Reveal>
+            <Reveal><div className="grid overflow-hidden bg-ink text-cream lg:grid-cols-2"><div className="p-8 md:p-12"><p className="text-xs uppercase tracking-[0.24em] text-peach">Latest recording</p><h2 className="mt-4 font-display text-5xl">Just Move, Part 03</h2><p className="mt-5 max-w-xl leading-relaxed text-cream/65">Winter Arc: Harmattan Flavor — Building Momentum. The third conversation in the series is now available.</p><div className="mt-8 flex flex-wrap gap-3"><Button asChild className="bg-cream text-ink hover:bg-terracotta hover:text-cream"><a href={JUST_MOVE_PART3_VIDEO_URL} target="_blank" rel="noreferrer noopener"><Play /> Watch Part 03</a></Button><Button asChild variant="outline" className="border-cream/40 bg-transparent text-cream hover:bg-cream hover:text-ink"><Link to="/just-move">Series page <ArrowRight /></Link></Button></div></div><div className="min-h-[320px] bg-ink"><img src={justMovePart3Asset} alt="Just Move III artwork: Winter Arc, Harmattan Flavor, Building Momentum" className="h-full w-full object-cover" /></div></div></Reveal>
 
             <div className="mt-16 border-t border-ink/25">
               {visibleEvents.map((event, index) => {
